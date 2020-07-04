@@ -18,4 +18,15 @@
 - WordPress
 - Gravity Forms
 
+**Roles**
+- Nellis
+    - Stay22 API recon
+    - Custom result coding for user
 
+- Jimbo
+   - ConvertKit or WordPress landing page
+   - WordPress thank you page with Stay22 embed and Gravity Forms survey
+
+- Together
+   - Survey questions that will help determine the development options
+   - Initial branding of offering - codename: boogaloo 
