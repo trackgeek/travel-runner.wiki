@@ -1,3 +1,3 @@
 Welcome to the travel-runner wiki!
 
-![](/images/test.png)
+![](/trackgeek/travel-runner/blob/master/images/test.png)
