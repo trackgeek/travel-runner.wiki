@@ -1,5 +1,10 @@
 # Welcome to the travel-runner wiki!
 
-## No fears the image below is just a test and won't be used for the real wiki in the future.
+## Long-term Goal: Create a platform for runners to book travel and stay near the best places to run.
 
-![](/trackgeek/travel-runner/blob/master/images/test.png)
+### Current objective: Validate market demand to book Airbnbs and hotel rooms via a map interface (Stay22)
+
+Experiment #1 (July 2020)
+
+
+
