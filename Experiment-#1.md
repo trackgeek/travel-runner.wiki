@@ -17,6 +17,7 @@
 - ConvertKit
 - WordPress
 - Gravity Forms
+- Google Analytics & Ads
 
 **Roles**
 - Nellis
