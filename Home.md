@@ -1,3 +1,3 @@
 Welcome to the travel-runner wiki!
 
-![](/test.png)
+![](/images/test.png)
