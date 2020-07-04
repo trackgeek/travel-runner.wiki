@@ -6,4 +6,4 @@
 
 **Testing/Validation Phase**
 
-*[Experiment 1](https://github.com/trackgeek/travel-runner/wiki/Experiment-%231) - In Planning*
+*[Experiment 1](https://github.com/trackgeek/travel-runner/wiki/Experiment-1) - In Planning*
